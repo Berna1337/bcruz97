@@ -19,12 +19,6 @@
       "draft": false
     },
     {
-      "image": "/gallery/img2198.jpeg",
-      "alt": "sunset-porto",
-      "date": "2024-08-11",
-      "draft": false
-    },
-    {
       "image": "/gallery/img4703.jpeg",
       "alt": "airplane-clouds",
       "date": "2025-08-06",
@@ -34,6 +28,12 @@
       "image": "/gallery/img3006.jpeg",
       "alt": "marrakesh-question",
       "date": "2024-12-06",
+      "draft": false
+    },
+    {
+      "image": "/gallery/img2198.jpeg",
+      "alt": "sunset-porto",
+      "date": "2024-08-11",
       "draft": false
     },
     {
